@@ -1,0 +1,41 @@
+{
+  "score": 7.8,
+  "voice_delivery": 8.1,
+  "body_language": 7.2,
+  "facial_expressions": 6.9,
+  "speech_clarity": 8.0,
+  "confidence": 8.3,
+  "tone_variation": 7.1,
+  "speaking_pace": 7.9,
+  "body_posture": 7.4,
+  "hand_gestures": 7.0,
+  "eye_contact": 7.5,
+  "overall_presentation_quality": 7.7,
+  "strengths": [
+    "Clear articulation and intelligible speech delivery",
+    "Stable upright posture supports authority"
+  ],
+  "weaknesses": [
+    "Facial animation could be stronger during key moments"
+  ],
+  "improvements": [
+    "Add more pitch contrast on transitions and closing statements",
+    "Use a few deliberate open-hand gestures to reinforce major points"
+  ],
+  "summary": "The presentation earns 7.8/10 overall, with strong clarity and solid confidence.",
+  "timelines": {
+    "speech_pace": [
+      { "time": 0.0, "value": 138.0 },
+      { "time": 9.8, "value": 144.0 }
+    ],
+    "gesture_frequency": [
+      { "time": 4.0, "value": 0.21 },
+      { "time": 12.0, "value": 0.29 }
+    ],
+    "emotion": [
+      { "time": 0.0, "label": "steady", "score": 0.66 },
+      { "time": 10.0, "label": "confident", "score": 0.79 }
+    ]
+  }
+}
+

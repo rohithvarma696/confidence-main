@@ -1,0 +1,14 @@
+{
+  "dataset_name": "confidence-demo-dataset",
+  "description": "Minimal local test fixture manifest for recording or dropping in phone-shot speech videos.",
+  "samples": [
+    {
+      "sample_id": "demo_speech_01",
+      "video_path": "sample_data/videos/demo_speech_01.mp4",
+      "recording_prompt_path": "sample_data/videos/demo_speech_01_script.txt",
+      "expected_report_path": "sample_data/expected_reports/demo_speech_01.json",
+      "notes": "Record a 45-60 second self-introduction on a phone camera and save it with this filename."
+    }
+  ]
+}
+

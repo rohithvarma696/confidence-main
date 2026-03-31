@@ -1,0 +1,346 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap");
+
+:root {
+  --bg: #fbf6ec;
+  --bg-strong: #f3e7cf;
+  --surface: rgba(255, 255, 255, 0.76);
+  --surface-strong: rgba(255, 255, 255, 0.92);
+  --ink: #132238;
+  --ink-soft: #4f5b6e;
+  --accent: #ff6b3d;
+  --accent-soft: #ffd8c7;
+  --teal: #13786b;
+  --blue: #0f4c81;
+  --border: rgba(19, 34, 56, 0.1);
+  --shadow: 0 24px 60px rgba(19, 34, 56, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(255, 107, 61, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(19, 120, 107, 0.14), transparent 26%),
+    linear-gradient(180deg, #fffdf9 0%, var(--bg) 48%, #f0ebde 100%);
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.8fr);
+  gap: 1.5rem;
+  align-items: stretch;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1,
+.panel h2,
+.chart-card h3 {
+  font-family: "Space Grotesk", sans-serif;
+  line-height: 1.05;
+  margin: 0 0 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  max-width: 10ch;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  max-width: 68ch;
+}
+
+.hero-card,
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+  border-radius: 28px;
+}
+
+.hero-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.panel {
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--teal);
+  margin-bottom: 0.75rem;
+}
+
+.muted,
+.hero-card small {
+  color: var(--ink-soft);
+}
+
+.segmented-control {
+  display: inline-flex;
+  padding: 0.35rem;
+  border-radius: 999px;
+  background: rgba(19, 34, 56, 0.05);
+  margin: 1rem 0 1.25rem;
+}
+
+.segmented-control button,
+.primary-button,
+.secondary-button {
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, background 0.2s ease;
+}
+
+.segmented-control button {
+  padding: 0.7rem 1rem;
+  background: transparent;
+  color: var(--ink-soft);
+}
+
+.segmented-control button.active {
+  background: var(--surface-strong);
+  color: var(--ink);
+}
+
+.primary-button,
+.secondary-button {
+  padding: 0.9rem 1.25rem;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, var(--accent), #ff8c42);
+  color: white;
+}
+
+.secondary-button {
+  background: rgba(19, 34, 56, 0.08);
+  color: var(--ink);
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.segmented-control button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.form-grid,
+.feedback-grid,
+.chart-grid,
+.button-row,
+.metric-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 0.45rem;
+  color: var(--ink-soft);
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 0.95rem 1rem;
+  color: var(--ink);
+}
+
+.file-drop {
+  border: 2px dashed rgba(19, 34, 56, 0.14);
+  border-radius: 22px;
+  padding: 1rem;
+  background: linear-gradient(135deg, rgba(255, 216, 199, 0.55), rgba(19, 120, 107, 0.06));
+}
+
+.file-drop input {
+  margin-bottom: 0.8rem;
+}
+
+.button-row {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-top: 1rem;
+}
+
+.info-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1rem;
+  background: rgba(19, 120, 107, 0.08);
+  color: var(--teal);
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+}
+
+.status {
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
+  margin: 1rem 0 0;
+}
+
+.status.ok {
+  background: rgba(19, 120, 107, 0.1);
+  color: var(--teal);
+}
+
+.status.error {
+  background: rgba(183, 45, 45, 0.1);
+  color: #8a2d2d;
+}
+
+.progress-header,
+.score-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(19, 34, 56, 0.08);
+  margin: 1rem 0 0.75rem;
+}
+
+.progress-bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(135deg, var(--teal), var(--blue));
+  border-radius: inherit;
+}
+
+.score-ring {
+  width: 150px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at center, white 0 56%, transparent 57%),
+    conic-gradient(var(--accent) 0 58%, var(--teal) 58% 84%, rgba(19, 34, 56, 0.12) 84% 100%);
+  box-shadow: inset 0 0 0 10px rgba(255, 255, 255, 0.85);
+}
+
+.score-ring span {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.score-ring small {
+  color: var(--ink-soft);
+}
+
+.metric-grid {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin-top: 1.25rem;
+}
+
+.metric-card {
+  padding: 1rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(19, 34, 56, 0.08);
+  display: grid;
+  gap: 0.4rem;
+}
+
+.metric-card span {
+  color: var(--ink-soft);
+}
+
+.metric-card strong {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.8rem;
+}
+
+.chart-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.chart-card-wide {
+  grid-column: span 2;
+}
+
+.feedback-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feedback-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.65rem;
+  color: var(--ink-soft);
+}
+
+.dashboard-error {
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .chart-grid,
+  .feedback-grid,
+  .score-hero {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chart-card-wide {
+    grid-column: span 1;
+  }
+
+  .score-ring {
+    width: 130px;
+  }
+}
